@@ -3,3 +3,4 @@
 * [Home](https://github.com/Parthaaaaa/practicelinux/wiki)
 
 **Linux**
+* [Vmware-shared-folder-configuration-with-host](https://github.com/Parthaaaaa/practicelinux/wiki/Vmware-shared-folder-configuration-with-host)
