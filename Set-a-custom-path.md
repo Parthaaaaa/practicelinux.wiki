@@ -13,7 +13,7 @@
   `echo $PATH`
 
 
-**Another method:**
+**Another method:(Global)**
 
 Add a file with the value you want the PATH to have in `/etc/profile.d`. These files are setup to be sourced by shells such as Bash, Csh Zsh, or tcsh.
 
