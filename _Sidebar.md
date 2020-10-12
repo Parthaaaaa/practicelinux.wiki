@@ -3,4 +3,5 @@
 * [Home](https://github.com/Parthaaaaa/practicelinux/wiki)
 
 **Linux**
-* [Vmware-shared-folder-configuration-with-host](https://github.com/Parthaaaaa/practicelinux/wiki/Vmware-shared-folder-configuration-with-host)
+* [Vmware shared folder configuration with host](https://github.com/Parthaaaaa/practicelinux/wiki/Vmware-shared-folder-configuration-with-host)
+* [Set a custom path](https://github.com/Parthaaaaa/practicelinux/wiki/Set-a-custom-path)
