@@ -24,4 +24,4 @@ or
 * Go to:`cd /mnt/hgfs` or `cd /mnt/`
 
 
-**It is recommended to mount the folder when you use because it affect the guest OS**
+**It is recommended to mount the folder only when you use.Because,it affect the performance of the guest OS**
