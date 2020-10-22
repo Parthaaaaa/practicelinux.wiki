@@ -19,7 +19,7 @@ Add a file with the value you want the PATH to have in `/etc/profile.d`. These f
 
 **Example:**
 
-If you needed to have the following value added to our PATH:
+If you needed to have the following value added to your PATH:
 
 /usr/local/share/bin
 
